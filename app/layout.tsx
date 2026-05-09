@@ -33,6 +33,7 @@ export default function RootLayout({
         <Link href="/dashboard">Dashboard</Link>
         <Link href="/blog">Blog</Link>
         <Link href="/contact">Contact</Link>
+          <Link href="/products">Products</Link>
       </header>
       <body className="min-h-full flex flex-col">{children}</body>
     </html>
